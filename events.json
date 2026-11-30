@@ -1,33 +1,6 @@
 {
- "updated": 1795413732,
+ "updated": 1796018522,
  "events": [
-  {
-   "sport": "dota2",
-   "t": 1795129200,
-   "end": 1795993140,
-   "title": "BLAST Slam 9",
-   "sub": "Dota 2 - online, final TBD",
-   "lq": "BLAST Slam",
-   "place": "Online"
-  },
-  {
-   "sport": "padel",
-   "t": 1795388400,
-   "end": 1795993140,
-   "title": "Mexico Major",
-   "sub": "Premier Padel - Acapulco",
-   "fip": "https://www.padelfip.com/events/mexico-major-2026/",
-   "place": "Acapulco",
-   "prize": "EUR 525K each"
-  },
-  {
-   "sport": "tennis",
-   "t": 1795474800,
-   "end": 1795993140,
-   "title": "Davis Cup Finals",
-   "sub": "Bologna",
-   "place": "SuperTennis, Bologna"
-  },
   {
    "sport": "dota2",
    "t": 1796166000,
@@ -47,7 +20,7 @@
   },
   {
    "sport": "padel",
-   "t": 1796598000,
+   "t": 1796857200,
    "end": 1797202740,
    "title": "Premier Padel Finals",
    "sub": "Barcelona",
@@ -59,6 +32,13 @@
    "t": 1796986800,
    "title": "Fury v Joshua",
    "sub": "Heavyweight - Cardiff",
+   "tbc": true
+  },
+  {
+   "sport": "boxing",
+   "t": 1797073200,
+   "title": "Bivol v Smith",
+   "sub": "Light heavy - Yekaterinburg",
    "tbc": true
   },
   {
@@ -75,7 +55,7 @@
    "sport": "boxing",
    "t": 1797678000,
    "title": "Haney v Paro",
-   "sub": "Welter unification - San Fran",
+   "sub": "Welter unification - SF",
    "tbc": true
   }
  ]
