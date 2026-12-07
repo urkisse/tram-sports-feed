@@ -1,5 +1,5 @@
 {
- "updated": 1796018522,
+ "updated": 1796623324,
  "events": [
   {
    "sport": "dota2",
@@ -12,18 +12,11 @@
    "prize": "USD 750K"
   },
   {
-   "sport": "boxing",
-   "t": 1796515200,
-   "title": "Benavidez v Cieslak",
-   "sub": "Cruiser unification - Phoenix",
-   "tbc": true
-  },
-  {
    "sport": "padel",
    "t": 1796857200,
    "end": 1797202740,
    "title": "Premier Padel Finals",
-   "sub": "Barcelona",
+   "sub": "Premier Padel - Barcelona",
    "fip": "https://www.padelfip.com/events/premier-padel-finals-2026/",
    "place": "Palau Sant Jordi, BCN"
   },
@@ -57,6 +50,14 @@
    "title": "Haney v Paro",
    "sub": "Welter unification - SF",
    "tbc": true
+  },
+  {
+   "sport": "tennis",
+   "t": 1799622000,
+   "end": 1801436340,
+   "title": "Australian Open",
+   "sub": "Grand Slam - Melbourne",
+   "place": "Melbourne Park"
   }
  ]
 }
