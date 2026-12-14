@@ -1,49 +1,6 @@
 {
- "updated": 1796623324,
+ "updated": 1797228099,
  "events": [
-  {
-   "sport": "dota2",
-   "t": 1796166000,
-   "end": 1797202740,
-   "title": "DreamLeague S30",
-   "sub": "Dota 2 - online",
-   "lq": "DreamLeague Season 30",
-   "place": "Online",
-   "prize": "USD 750K"
-  },
-  {
-   "sport": "padel",
-   "t": 1796857200,
-   "end": 1797202740,
-   "title": "Premier Padel Finals",
-   "sub": "Premier Padel - Barcelona",
-   "fip": "https://www.padelfip.com/events/premier-padel-finals-2026/",
-   "place": "Palau Sant Jordi, BCN"
-  },
-  {
-   "sport": "boxing",
-   "t": 1796986800,
-   "title": "Fury v Joshua",
-   "sub": "Heavyweight - Cardiff",
-   "tbc": true
-  },
-  {
-   "sport": "boxing",
-   "t": 1797073200,
-   "title": "Bivol v Smith",
-   "sub": "Light heavy - Yekaterinburg",
-   "tbc": true
-  },
-  {
-   "sport": "cs2",
-   "t": 1797159600,
-   "title": "CS2 Major Final",
-   "sub": "TBD v TBD - Singapore",
-   "tbc": true,
-   "lq": "PGL Major",
-   "place": "Singapore",
-   "prize": "USD 1.25M"
-  },
   {
    "sport": "boxing",
    "t": 1797678000,
